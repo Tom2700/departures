@@ -1,0 +1,230 @@
+即将出发 · DEPARTURES　/　V12　2026-12-16
+铁路按携程 2026-12-17 车次区间公开时刻交叉整理，仅展示已选站点。普速展示辽宁选段。航空采用 FlightConnections 同航线非指定日期的班表样本，机型为参考，途经城市为艺术化航迹。时刻表可变，不用于出行。
+地图线路是基于 OSM 铁路网的路径推算，里程为投影路径估算，不是铁路营业里程。部分图鉴参数随具体配置而变化。
+
+G8069 · 大连北19:39 → 营口东20:28/20:30 → 鞍山西20:50/20:52 → 辽阳21:03/21:05 → 沈阳北21:31
+https://trains.ctrip.com/trainbooking/anshan-shenyang/
+https://trains.ctrip.com/trainbooking/dalian-anshan/
+https://trains.ctrip.com/trainbooking/dalian-liaoyang/
+https://trains.ctrip.com/trainbooking/dalian-yingkou/
+https://trains.ctrip.com/trainbooking/liaoyang-shenyang/
+https://trains.ctrip.com/trainbooking/yingkou-shenyang/
+
+G8102 · 沈阳06:50 → 营口东07:32/07:34 → 大连北08:22
+https://trains.ctrip.com/trainbooking/shenyang-dalian/
+https://trains.ctrip.com/trainbooking/shenyang-yingkou/
+https://trains.ctrip.com/trainbooking/yingkou-dalian/
+
+G8064 · 沈阳15:27 → 辽阳15:49/15:51 → 瓦房店西16:42/16:44 → 大连北17:08
+https://trains.ctrip.com/trainbooking/liaoyang-dalian/
+https://trains.ctrip.com/trainbooking/shenyang-dalian/
+https://trains.ctrip.com/trainbooking/shenyang-liaoyang/
+https://trains.ctrip.com/trainbooking/shenyang-wafangdian/
+https://trains.ctrip.com/trainbooking/wafangdian-dalian/
+
+G8063 · 大连北12:15 → 鲅鱼圈12:52/12:54 → 盖州西13:05/13:07 → 海城西13:26/13:28 → 沈阳14:04
+https://trains.ctrip.com/trainbooking/bayuquan-shenyang/
+https://trains.ctrip.com/trainbooking/dalian-bayuquan/
+https://trains.ctrip.com/trainbooking/dalian-gaizhou/
+https://trains.ctrip.com/trainbooking/dalian-haicheng/
+https://trains.ctrip.com/trainbooking/gaizhou-shenyang/
+https://trains.ctrip.com/trainbooking/haicheng-shenyang/
+
+D7613 · 沈阳北08:34 → 本溪09:09/09:11 → 南芬北09:21/09:23 → 丹东10:06
+https://trains.ctrip.com/trainbooking/benxi-dandong/
+https://trains.ctrip.com/trainbooking/nanfen-dandong/
+https://trains.ctrip.com/trainbooking/shenyang-benxi/
+https://trains.ctrip.com/trainbooking/shenyang-nanfen/
+
+D7631 · 沈阳07:00 → 本溪07:31/07:33 → 丹东08:28
+https://trains.ctrip.com/trainbooking/benxi-dandong/
+https://trains.ctrip.com/trainbooking/shenyang-benxi/
+
+D7620 · 丹东13:36 → 本溪14:19/14:21 → 沈阳14:53
+https://trains.ctrip.com/trainbooking/benxi-shenyang/
+https://trains.ctrip.com/trainbooking/dandong-benxi/
+
+D7638 · 丹东20:14 → 本溪20:57/21:00 → 沈阳北21:36
+https://trains.ctrip.com/trainbooking/benxi-shenyang/
+https://trains.ctrip.com/trainbooking/dandong-benxi/
+
+D8074 · 沈阳16:35 → 辽中17:07/17:09 → 锦州北18:07
+https://trains.ctrip.com/trainbooking/liaozhong-jinzhou/
+https://trains.ctrip.com/trainbooking/shenyang-jinzhou/
+https://trains.ctrip.com/trainbooking/shenyang-liaozhong/
+
+D8073 · 锦州北07:59 → 盘锦北08:27/08:29 → 台安08:51/08:53 → 辽中09:09/09:12 → 沈阳09:48
+https://trains.ctrip.com/trainbooking/jinzhou-liaozhong/
+https://trains.ctrip.com/trainbooking/jinzhou-panjin/
+https://trains.ctrip.com/trainbooking/jinzhou-shenyang/
+https://trains.ctrip.com/trainbooking/jinzhou-taian/
+https://trains.ctrip.com/trainbooking/liaozhong-shenyang/
+https://trains.ctrip.com/trainbooking/panjin-shenyang/
+https://trains.ctrip.com/trainbooking/taian-shenyang/
+
+Z102 · 铁岭17:48 → 沈阳北18:31/18:45 → 锦州南20:23
+https://trains.ctrip.com/trainbooking/shenyang-jinzhou/
+https://trains.ctrip.com/trainbooking/tieling-shenyang/
+
+Z518 · 铁岭17:59 → 沈阳北18:43/18:53 → 锦州南20:35
+https://trains.ctrip.com/trainbooking/shenyang-jinzhou/
+https://trains.ctrip.com/trainbooking/tieling-shenyang/
+
+Z517 · 锦州南08:32 → 沈阳北10:26/10:35 → 铁岭11:13
+https://trains.ctrip.com/trainbooking/jinzhou-shenyang/
+https://trains.ctrip.com/trainbooking/shenyang-tieling/
+
+Z174 · 沈阳北18:36 → 锦州南20:13
+https://trains.ctrip.com/trainbooking/shenyang-jinzhou/
+
+Z383 · 锦州南07:09 → 沈阳北09:05
+https://trains.ctrip.com/trainbooking/jinzhou-shenyang/
+
+Z368 · 铁岭17:19 → 沈阳北18:01
+https://trains.ctrip.com/trainbooking/tieling-shenyang/
+
+CZ6503 · 沈阳桃仙08:00 → 鞍山(模拟)08:24 → 营口(模拟)08:35 → 大连(模拟)08:54 → 烟台(模拟)09:07 → 青岛(模拟)09:22 → 盐城(模拟)09:47 → 上海浦东10:35
+https://www.flightconnections.com/flights-from-she-to-pvg
+
+CZ6301 · 沈阳桃仙08:00 → 营口(模拟)08:45 → 渤海(模拟)09:11 → 济南(模拟)09:44 → 徐州(模拟)10:05 → 武汉(模拟)10:43 → 长沙(模拟)11:05 → 广州白云12:30
+https://www.flightconnections.com/flights-from-she-to-can
+
+CA1602 · 沈阳桃仙09:00 → 盘锦(模拟)09:31 → 锦州(模拟)09:39 → 秦皇岛(模拟)09:59 → 唐山(模拟)10:13 → 北京首都10:45
+https://www.flightconnections.com/flights-from-she-to-pek
+
+CZ6401 · 沈阳桃仙08:15 → 盘锦(模拟)08:56 → 锦州(模拟)09:07 → 秦皇岛(模拟)09:26 → 天津(模拟)09:45 → 郑州(模拟)10:31 → 西安(模拟)11:03 → 成都天府12:30
+https://www.flightconnections.com/flights-from-she-to-tfu
+
+CA8953 · 大连周水子07:50 → 烟台(模拟)08:24 → 青岛(模拟)08:41 → 盐城(模拟)09:09 → 上海浦东09:55
+https://www.flightconnections.com/flights-from-dlc-to-pvg
+
+CZ6321 · 大连周水子07:30 → 烟台(模拟)08:14 → 徐州(模拟)09:02 → 武汉(模拟)09:41 → 长沙(模拟)10:04 → 广州白云11:25
+https://www.flightconnections.com/flights-from-dlc-to-can
+
+CA8991 · 大连周水子07:30 → 渤海(模拟)08:01 → 唐山(模拟)08:29 → 北京首都09:05
+https://www.flightconnections.com/flights-from-dlc-to-pek
+
+CA8925 · 大连周水子07:25 → 渤海(模拟)07:58 → 济南(模拟)08:37 → 郑州(模拟)09:05 → 西安(模拟)09:37 → 成都天府10:55
+https://www.flightconnections.com/flights-from-dlc-to-tfu
+
+载具参考资料
+https://www.aircraft.airbus.com/en/aircraft/a320-family/a321neo
+https://www.aircraft.airbus.com/en/aircraft/a320-family/a320neo
+https://www.boeing.com/commercial/737ng
+https://www.crrcgc.cc/cccl/2017-11/08/article_A8461F9984FC41E2A8B0081F35192574.html
+https://www.crrcgc.cc/crrcgc/2026-05/09/article_2026050913223522162.html
+https://www.crrcgc.cc/crrcgc/2026-05/09/article_2026050916470529267.html
+
+Earth Night Map and Earth Clouds · Solar System Scope · CC BY 4.0
+https://www.solarsystemscope.com/textures/
+https://creativecommons.org/licenses/by/4.0/
+Eastern hemisphere excerpts compressed, color-graded, reprojected and animated with procedural lighting.
+Terrain from Mapzen Terrain Tiles · AWS Open Data, Terrarium z6. Elevation processed into a relief texture.
+© OpenStreetMap contributors · ODbL 1.0
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+辽宁提取自 https://download.geofabrik.de/asia/china/liaoning.html
+陆地轮廓来自 Natural Earth，公共领域。https://www.naturalearthdata.com/
+高程来源为 Mapzen Terrain Tiles（Terrarium，z8），通过 AWS Open Data 取得。数据包含 SRTM、GMTED、ETOPO1 等来源，已重投影及处理坡面明暗。
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+V11 新增地形数据来自同一 Mapzen Terrain Tiles / AWS Terrarium 数据集。
+z10 共 396 块，x 850–871、y 376–393。z12 共 256 块，x 3446–3461、y 1522–1537。
+高程经量化、坡向阴影计算、局部起伏合成和 WebP 压缩。按视口混合分辨率，局部纹理为程序化视觉增强。
+
+实录取自其他行程，非演示班次的官方播报。网页使用 Freesound 的 MP3 预览并在播放时滤波和调节音量。
+Air China recordings by fkunze, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ChinaAirBejingChinese.mp3 https://freesound.org/people/fkunze/sounds/203166/
+ChinaAirBejingEng.mp3 https://freesound.org/people/fkunze/sounds/203165/
+High Speed Train Cabin, China by mycompasstv https://freesound.org/people/mycompasstv/sounds/474615/
+Fast Train - Nanjing to Shanghai Intercity by timsc https://freesound.org/people/timsc/sounds/187247/
+Both train recordings CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+MIT License
+
+Copyright (c) 2026 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
