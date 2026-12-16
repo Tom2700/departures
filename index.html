@@ -263,14 +263,26 @@ window.dusk122 = function(en=false){
  const [line,far]=layer.children
  line.textContent=en?'Dusk falls. The journey has just begun.':'天色渐晚，旅途刚刚开始。'
  far.textContent=en?'Connecting to the horizon…':'正在连接远方'
- let began=null,paused=null,raf=0,leave=null
+ let began=null,paused=null,raf=0,leave=null,lastFrame=0,travel=0
  const smooth=(x,a,b)=>{let k=Math.max(0,Math.min(1,(x-a)/(b-a)));return k*k*(3-2*k)}
  function visibility(){
   const now=performance.now()
   if(document.hidden)paused=now
-  else if(paused!==null){began+=now-paused;paused=null}
+  else if(paused!==null){began+=now-paused;paused=null;lastFrame=now}
  }
- function age(now){return began===null?0:Math.max(0,((paused??now)-began)/1000)}
+ // Both render loops share the same RAF timestamp. After a stall, do
+ // not fast-forward through the window or skip the atlas crossfade.
+ function progress(now){
+  if(leave!==null && paused===null && now>lastFrame){
+   travel+=Math.min(now-lastFrame,50)
+   lastFrame=now
+  }
+  return travel/1000
+ }
+ function age(now){
+  if(leave!==null)return leave+progress(now)
+  return began===null?0:Math.max(0,((paused??now)-began)/1000)
+ }
  function paint(now){
   const e=age(now), z=leave===null?0:Math.max(0,e-leave)
   const clock=find('hTime')||find('clock121'),btn=document.querySelector('#lounge10 .depart')||find('firstGo')
@@ -293,14 +305,14 @@ window.dusk122 = function(en=false){
   cancelAnimationFrame(raf);document.removeEventListener('visibilitychange',visibility)
   layer.remove()
  }
- return {layer,age,reduced,stop,
+ return {layer,age,progress,reduced,stop,
   begin(){
    if(began!==null)return
    began=performance.now();performance.mark('boarding')
    if(reduced){far.style.opacity=.8;return}
    document.addEventListener('visibilitychange',visibility);paint(began)
   },
-  launch(now){leave=age(now);return leave}
+  launch(now){leave=age(now);lastFrame=now}
  }
 }
 
@@ -313,4 +325,4 @@ first.onclick=()=>queue121('go')
 window.earlyKey121=e=>{if(['Enter',' ','Escape'].includes(e.key)){e.preventDefault();queue121(e.key==='Escape'?'skip':'go')}}
 if(['#air','#map','#rail'].includes(location.hash))first.hidden=true
 else window.addEventListener('keydown',window.earlyKey121,true)
-</script><script src="launch122.js?v=1" defer fetchpriority="high" onerror="failure()"></script></body></html>
+</script><script src="launch122.js?v=2" defer fetchpriority="high" onerror="failure()"></script></body></html>
