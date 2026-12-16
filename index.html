@@ -1,4 +1,5 @@
-<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="黄昏，从辽宁出发。24 趟列车与航班的沉浸式旅程。"><title>即将出发 · DEPARTURES · V12</title><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20fill%3D%22%23092441%22%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2211%22%2F%3E%3Cpath%20fill%3D%22%23d5eeff%22%20d%3D%22M6%2022L42%206%2027%2043%2021%2028%2034%2014%2017%2026Z%22%2F%3E%3C%2Fsvg%3E"><style>body{margin:0;background:#041225;color:white}#boot{position:fixed;inset:0;display:grid;place-content:center;letter-spacing:.24em;font:16px system-ui;text-align:center;color:#bdd9ef}#boot small{margin-top:18px;color:#ffdaaa}</style><meta property="og:title" content="即将出发 · DEPARTURES"><meta property="og:image" content="https://tom2700.github.io/departures/cover.jpg"><meta property="og:description" content="在辽宁的黄昏，遇见下一趟旅程。"><link rel="preload" as="image" href="night.webp?v=12"><link rel="preload" as="image" href="cloud.webp?v=12"><link rel="preload" as="image" href="relief.webp?v=12"><style>*{box-sizing:border-box}body{margin:0;overflow:hidden;background:#02132b;color:#f2f8ff;font:14px "Helvetica Neue","PingFang SC",sans-serif;--w:clamp(405px,32vw,520px);--a:#8ce0ff;font-variant-numeric:tabular-nums;user-select:none}
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="黄昏，从辽宁出发。24 趟列车与航班的沉浸式旅程。"><title>即将出发 · DEPARTURES · V12</title><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20fill%3D%22%23092441%22%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2211%22%2F%3E%3Cpath%20fill%3D%22%23d5eeff%22%20d%3D%22M6%2022L42%206%2027%2043%2021%2028%2034%2014%2017%2026Z%22%2F%3E%3C%2Fsvg%3E"><style>body{margin:0;background:#041225;color:white}#boot{position:fixed;inset:0;display:grid;place-content:center;letter-spacing:.24em;font:16px system-ui;text-align:center;color:#bdd9ef}#boot small{margin-top:18px;color:#ffdaaa}</style><meta property="og:title" content="即将出发 · DEPARTURES"><meta property="og:image" content="https://tom2700.github.io/departures/cover.jpg"><meta property="og:description" content="在辽宁的黄昏，遇见下一趟旅程。"><!--first121--><link rel="preload" as="image" fetchpriority="high" href="first121.jpg">
+<style>*{box-sizing:border-box}body{margin:0;overflow:hidden;background:#02132b;color:#f2f8ff;font:14px "Helvetica Neue","PingFang SC",sans-serif;--w:clamp(405px,32vw,520px);--a:#8ce0ff;font-variant-numeric:tabular-nums;user-select:none}
 button{cursor:pointer;font:inherit;background:none;color:inherit;border:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:20px;padding:9px 12px;transition:.24s}
 button:hover,.sel{background:#97d9ff22;color:#aff2ff}button:active{scale:.96}svg{vertical-align:middle}small{font-size:11px;letter-spacing:1.4px;color:#a6bdd8}
 #map{position:absolute;inset:0;background:center/100% 100% url();transition:transform .94s cubic-bezier(.21,.78,.2,1)}
@@ -222,18 +223,24 @@ html[lang=en] .flight8 .views:after{content:'Drag to look'}
 @media(max-height:790px){.deck{padding:3px 0}.deck button{padding:5px}.open #head{padding:8px 0}.open #bar{padding:4px 0 8px}.record p{margin:6px 0}.open #scroll .info strong{font-size:15px!important}.open #scroll .info small{font-size:10px}.open #scroll .house{max-height:50px}}
 .ride .mix12{display:block}.ride .mix12[hidden]{display:none!important}.ride .mix12 input{display:block;width:100px}.open .record{scrollbar-gutter:stable}
 #beyond{position:fixed;left:2.3%;bottom:96px;color:#ffdda2;padding:12px 20px;z-index:6;border-radius:18px;font-size:14px}
-</style><body><div id="boot">即 将 出 发　 /　 DEPARTURES<small>18:30　 ·　 辽宁</small></div><script>function failure(){document.body.innerHTML='<div id="boot">加载中断，请检查网络与 WebGL 2 硬件加速<br>Check connection and WebGL 2<button onclick="location.reload()">重试 · Retry</button></div>'}</script><script>
-async function launch(){
-let r;for(let n=0;n<3;n++){try{r=await fetch('geo.gz?v=12',{cache:n?'reload':'default'});if(r.ok)break}catch{}}
-if(!r?.ok)throw Error('map unavailable')
-const total=Number(r.headers.get('Content-Length')),stream=r.body.getReader(),chunks=[];let count=0
-while(true){const {done,value}=await stream.read();if(done)break;count+=value.length;chunks.push(value);document.querySelector('#boot small').textContent='辽宁　 /　 '+(total?Math.min(100,Math.round(count/total*100))+'%':(count/1048576).toFixed(1)+' MB')}
-r=new Response(new Blob(chunks))
 
-let b=new Uint8Array(await r.arrayBuffer()),parts=[]
-for(let i=0;i<b.length;i+=32768)parts.push(String.fromCharCode(...b.subarray(i,i+32768)))
-window.bytes12=parts.join('');document.querySelector('#boot small').textContent='18:30　 /　 暮色将至'
-let a=document.createElement('script');a.src='app.js?v=12';a.onerror=failure;a.onload=()=>{window.bytes12=null};document.head.append(a)
-}
-window.addEventListener('error',()=>{if(document.getElementById('boot'))failure()});launch().catch(failure)
-</script>
+#boot{position:fixed;inset:0;background:#020917;z-index:99998;letter-spacing:normal;text-align:left}
+#arrival{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+#hGo.boarding,#firstGo.boarding{background:linear-gradient(105deg,#061a30aa 23%,#376a956b 51%,#08162e88 75%);background-size:250% 100%;animation:boarding121 2.6s linear infinite}
+@keyframes boarding121{from{background-position:125% 0}to{background-position:-35% 0}}
+@media(prefers-reduced-motion:reduce){#hGo.boarding,#firstGo.boarding{animation:none}}
+#firstGo{position:absolute;top:3.4%;right:2.5%;min-width:90px;padding:8px 18px;font-size:14px;letter-spacing:.1em;background:#04132542;color:#dceaffdc;border:1px solid #b4dafa59;border-radius:40px}
+#clock121{position:absolute;bottom:5%;left:3%;font:200 clamp(26px,2.05vw,46px) "Helvetica Neue",sans-serif;color:#e4f2ffdc;text-shadow:0 2px 14px #000}
+#boot #clock121 small{font-size:11px;letter-spacing:.25em;display:block;margin-top:3px;color:#cbdbefc7}
+#lounge10 #arrival{transition:opacity .45s .65s}#lounge10.loaded #arrival{opacity:0}
+.detailRetry{position:fixed;top:143px;left:2.3%;padding:12px 18px;z-index:20}
+</style><body><div id="boot"><img id="arrival" elementtiming="arrival" src="first121.jpg" alt="" fetchpriority="high"><div id="clock121">18:30<small>北京时间</small></div><button id="firstGo">出 发 ↗</button></div>
+<script>
+function failure(){let b=document.getElementById('hGo')||document.getElementById('firstGo');if(b){b.disabled=false;b.textContent='重试 · Retry';b.onclick=()=>location.reload()}else document.body.innerHTML='<div id="boot"><button onclick="location.reload()">重新加载 · Retry</button></div>'}
+window.addEventListener('error',()=>{if(document.getElementById('firstGo'))failure()});const first=document.getElementById('firstGo')
+function queue121(v){window.early121=v;first.classList.add('boarding');first.textContent='准备出发…'}
+first.onclick=()=>queue121('go')
+window.earlyKey121=e=>{if(['Enter',' ','Escape'].includes(e.key)){e.preventDefault();queue121(e.key==='Escape'?'skip':'go')}}
+if(['#air','#map','#rail'].includes(location.hash))first.hidden=true
+else window.addEventListener('keydown',window.earlyKey121,true)
+</script><script src="launch121.js?v=1" defer fetchpriority="high" onerror="failure()"></script></body></html>
