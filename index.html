@@ -226,21 +226,91 @@ html[lang=en] .flight8 .views:after{content:'Drag to look'}
 
 #boot{position:fixed;inset:0;background:#020917;z-index:99998;letter-spacing:normal;text-align:left}
 #arrival{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
-#hGo.boarding,#firstGo.boarding{background:linear-gradient(105deg,#061a30aa 23%,#376a956b 51%,#08162e88 75%);background-size:250% 100%;animation:boarding121 2.6s linear infinite}
-@keyframes boarding121{from{background-position:125% 0}to{background-position:-35% 0}}
-@media(prefers-reduced-motion:reduce){#hGo.boarding,#firstGo.boarding{animation:none}}
 #firstGo{position:absolute;top:3.4%;right:2.5%;min-width:90px;padding:8px 18px;font-size:14px;letter-spacing:.1em;background:#04132542;color:#dceaffdc;border:1px solid #b4dafa59;border-radius:40px}
 #clock121{position:absolute;bottom:5%;left:3%;font:200 clamp(26px,2.05vw,46px) "Helvetica Neue",sans-serif;color:#e4f2ffdc;text-shadow:0 2px 14px #000}
 #boot #clock121 small{font-size:11px;letter-spacing:.25em;display:block;margin-top:3px;color:#cbdbefc7}
 #lounge10 #arrival{transition:opacity .45s .65s}#lounge10.loaded #arrival{opacity:0}
 .detailRetry{position:fixed;top:143px;left:2.3%;padding:12px 18px;z-index:20}
-</style><body><div id="boot"><img id="arrival" elementtiming="arrival" src="first121.jpg" alt="" fetchpriority="high"><div id="clock121">18:30<small>北京时间</small></div><button id="firstGo">出 发 ↗</button></div>
+#boarding122,#sky122{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#sky122{opacity:0;background:linear-gradient(transparent 69%,#00091e77)}
+#sky122 svg{width:100%;height:100%}
+#sky122 path{stroke:#84d7ff;stroke-width:2.2;fill:none;stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 6px #2594ff)}
+#sky122 circle{fill:#cbf5ff;filter:drop-shadow(0 0 9px #38acff);animation:pulse122 2.7s ease-in-out infinite alternate}
+#sky122:before{content:'';position:absolute;left:78%;top:4%;width:10%;height:1px;background:linear-gradient(90deg,#fff,#89ceff66,transparent);box-shadow:0 0 6px #7ccfff;animation:fall122 6.6s linear infinite}
+#sky122:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 87% 83%,#8bcfff44,transparent 12%);animation:pulse122 2s ease-in-out alternate infinite}
+@keyframes pulse122{from{opacity:.2}to{opacity:.98}}
+@keyframes fall122{0%{opacity:0;transform:rotate(-12deg)}8%{opacity:.9}36%,100%{opacity:0;transform:translate(-23vw,4.9vw) rotate(-12deg)}}
+#duskLine,#far122{position:absolute;inset:auto 0 11%;text-align:center;font:400 clamp(16px,1.34vw,28px) "Songti SC","STSong","Noto Serif CJK SC",serif;letter-spacing:.29em;color:#fff1db;text-shadow:0 1px 8px #000,0 0 30px #fcad61a1;opacity:0}
+#far122{font-size:13px;color:#d8eaff;bottom:8%}
+#lounge10 .depart{transition:none}
+#lounge10 #jump{opacity:.3;transition:opacity .35s}
+#lounge10 #jump:hover,#lounge10 #jump:focus-visible{opacity:.9}
+#lounge10 #arrival{transition:none}
+#lounge10 canvas{transition:none}
+#lounge10.loaded #sky122{opacity:0!important;transition:opacity .6s}
+#lounge10.loaded #arrival{opacity:0;transition:opacity .6s}
+@media(max-width:620px){#duskLine{bottom:20%;letter-spacing:.12em}}
+@media(prefers-reduced-motion:reduce){#sky122{display:none}}
+</style><body><div id="boot"><img id="arrival" elementtiming="arrival" src="first121.jpg" alt="" fetchpriority="high"><div id="sky122"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice"><path pathLength="1" d="M416 576 Q760 372 1087 460"/><circle cx="1087" cy="460" r="5"/></svg></div><div id="clock121"><span>18:30</span><small>北京时间</small></div><button id="firstGo">出 发 ↗</button></div>
 <script>
-function failure(){let b=document.getElementById('hGo')||document.getElementById('firstGo');if(b){b.disabled=false;b.textContent='重试 · Retry';b.onclick=()=>location.reload()}else document.body.innerHTML='<div id="boot"><button onclick="location.reload()">重新加载 · Retry</button></div>'}
+// Runs inline, before the WebGL bundle. The same clock survives the poster handoff.
+window.dusk122 = function(en=false){
+ const find=id=>document.getElementById(id)
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+ const layer=document.createElement('div')
+ layer.id='boarding122'
+ layer.innerHTML='<div id="duskLine"></div><div id="far122" role="status"></div>'
+ const [line,far]=layer.children
+ line.textContent=en?'Dusk falls. The journey has just begun.':'天色渐晚，旅途刚刚开始。'
+ far.textContent=en?'Connecting to the horizon…':'正在连接远方'
+ let began=null,paused=null,raf=0,leave=null
+ const smooth=(x,a,b)=>{let k=Math.max(0,Math.min(1,(x-a)/(b-a)));return k*k*(3-2*k)}
+ function visibility(){
+  const now=performance.now()
+  if(document.hidden)paused=now
+  else if(paused!==null){began+=now-paused;paused=null}
+ }
+ function age(now){return began===null?0:Math.max(0,((paused??now)-began)/1000)}
+ function paint(now){
+  const e=age(now), z=leave===null?0:Math.max(0,e-leave)
+  const clock=find('hTime')||find('clock121'),btn=document.querySelector('#lounge10 .depart')||find('firstGo')
+  if(btn)btn.style.opacity=1-smooth(e,0,.38)
+  if(clock){
+   clock.style.opacity=(1-smooth(e,.85,1.14)+smooth(e,1.14,1.55))*(1-smooth(e,1.78,3.03))
+   if(e>=1.14&&clock.firstElementChild.textContent!=='18:31')clock.firstElementChild.textContent='18:31'
+  }
+  line.style.opacity=smooth(e,.22,1.06)*(1-smooth(e,3.84,5.51))*(1-smooth(z,Math.max(.12,1.8-(leave??0)),Math.max(1.25,2.85-(leave??0))))
+  line.style.transform='translateY('+((1-smooth(e,.22,1.42))*9)+'px)'
+  far.style.opacity=.72*smooth(e,15,16.3)*(1-smooth(z,0,.55))
+  const sky=find('sky122')
+  if(sky&&e<6&&!sky.closest(".loaded")){
+   sky.style.opacity=smooth(e,.06,1.5)
+   sky.querySelector('path').style.strokeDashoffset=1-smooth(e,2.48,5.34)
+  }
+  raf=requestAnimationFrame(paint)
+ }
+ function stop(){
+  cancelAnimationFrame(raf);document.removeEventListener('visibilitychange',visibility)
+  layer.remove()
+ }
+ return {layer,age,reduced,stop,
+  begin(){
+   if(began!==null)return
+   began=performance.now();performance.mark('boarding')
+   if(reduced){far.style.opacity=.8;return}
+   document.addEventListener('visibilitychange',visibility);paint(began)
+  },
+  launch(now){leave=age(now);return leave}
+ }
+}
+
+window.bootDusk=dusk122()
+document.getElementById('boot').append(bootDusk.layer)
+function failure(){window.bootDusk?.stop();let b=document.getElementById('hGo')||document.getElementById('firstGo');if(b){b.style.opacity=1;b.parentElement.style.opacity=1;b.parentElement.inert=false;b.disabled=false;b.textContent='重试 · Retry';b.onclick=()=>location.reload()}else document.body.innerHTML='<div id="boot"><button onclick="location.reload()">重新加载 · Retry</button></div>'}
 window.addEventListener('error',()=>{if(document.getElementById('firstGo'))failure()});const first=document.getElementById('firstGo')
-function queue121(v){window.early121=v;first.classList.add('boarding');first.textContent='准备出发…'}
+function queue121(v){window.early121=v;first.disabled=true;bootDusk.begin()}
 first.onclick=()=>queue121('go')
 window.earlyKey121=e=>{if(['Enter',' ','Escape'].includes(e.key)){e.preventDefault();queue121(e.key==='Escape'?'skip':'go')}}
 if(['#air','#map','#rail'].includes(location.hash))first.hidden=true
 else window.addEventListener('keydown',window.earlyKey121,true)
-</script><script src="launch121.js?v=1" defer fetchpriority="high" onerror="failure()"></script></body></html>
+</script><script src="launch122.js?v=1" defer fetchpriority="high" onerror="failure()"></script></body></html>
