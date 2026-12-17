@@ -316,13 +316,13 @@ window.dusk122 = function(en=false, flightSeconds=8){
  }
 }
 
-window.bootDusk=dusk122(false,6)
+window.bootDusk=dusk122()
 document.getElementById('boot').append(bootDusk.layer)
 function failure(){window.bootDusk?.stop();let b=document.getElementById('hGo')||document.getElementById('firstGo');if(b){b.style.opacity=1;b.parentElement.style.opacity=1;b.parentElement.inert=false;b.disabled=false;b.textContent='重试 · Retry';b.onclick=()=>location.reload()}else document.body.innerHTML='<div id="boot"><button onclick="location.reload()">重新加载 · Retry</button></div>'}
 window.addEventListener('error',()=>{if(document.getElementById('firstGo'))failure()});const first=document.getElementById('firstGo')
-function queue121(v){window.early121=v;first.disabled=true;bootDusk.begin()}
+function queue121(v){window.early121=v;first.disabled=true;first.style.opacity='.35';if(v==='skip'||bootDusk.reduced)bootDusk.begin();else document.getElementById('sky122').style.opacity='.65'}
 first.onclick=()=>queue121('go')
 window.earlyKey121=e=>{if(['Enter',' ','Escape'].includes(e.key)){e.preventDefault();queue121(e.key==='Escape'?'skip':'go')}}
 if(['#air','#map','#rail'].includes(location.hash))first.hidden=true
 else window.addEventListener('keydown',window.earlyKey121,true)
-</script><script src="launch123.js?v=1" async fetchpriority="high" onerror="failure()"></script></body></html>
+</script><script src="launch123.js?v=hall6" async fetchpriority="high" onerror="failure()"></script></body></html>
