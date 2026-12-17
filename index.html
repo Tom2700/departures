@@ -254,7 +254,7 @@ html[lang=en] .flight8 .views:after{content:'Drag to look'}
 #lounge10.waitingForAtlas #far122{opacity:.72!important;transition:opacity .65s}</style><body><div id="boot"><img id="arrival" elementtiming="arrival" src="first121.jpg" alt="" fetchpriority="high"><div id="sky122"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice"><path pathLength="1" d="M416 576 Q760 372 1087 460"/><circle cx="1087" cy="460" r="5"/></svg></div><div id="clock121"><span>18:30</span><small>北京时间</small></div><button id="firstGo">出 发 ↗</button></div>
 <script>
 // Runs inline, before the WebGL bundle. The same clock survives the poster handoff.
-window.dusk122 = function(en=false){
+window.dusk122 = function(en=false, flightSeconds=8){
  const find=id=>document.getElementById(id)
  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
  const layer=document.createElement('div')
@@ -277,7 +277,7 @@ window.dusk122 = function(en=false){
    travel+=Math.min(now-lastFrame,50)
    lastFrame=now
   }
-  return travel/1000
+  return (travel/1000)*(8/flightSeconds)
  }
  function age(now){
   if(leave!==null)return leave+progress(now)
@@ -316,7 +316,7 @@ window.dusk122 = function(en=false){
  }
 }
 
-window.bootDusk=dusk122()
+window.bootDusk=dusk122(false,6)
 document.getElementById('boot').append(bootDusk.layer)
 function failure(){window.bootDusk?.stop();let b=document.getElementById('hGo')||document.getElementById('firstGo');if(b){b.style.opacity=1;b.parentElement.style.opacity=1;b.parentElement.inert=false;b.disabled=false;b.textContent='重试 · Retry';b.onclick=()=>location.reload()}else document.body.innerHTML='<div id="boot"><button onclick="location.reload()">重新加载 · Retry</button></div>'}
 window.addEventListener('error',()=>{if(document.getElementById('firstGo'))failure()});const first=document.getElementById('firstGo')
